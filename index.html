@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simon V | Data Scientist Portfolio</title>
+  <meta name="description" content="Simon V — Aspiring Data Scientist. Machine Learning, Deep Learning and Generative AI projects with live demos." />
+  <meta name="theme-color" content="#030712" />
+  <meta property="og:title" content="Simon V | Data Scientist Portfolio" />
+  <meta property="og:description" content="ML, Deep Learning and GenAI projects with live demos." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/profile.jpeg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23030712'/><text x='50' y='68' font-size='56' font-weight='700' text-anchor='middle' fill='%2300d4ff' font-family='sans-serif'>S</text></svg>" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="loader" aria-hidden="true"><div class="ld-ring"></div><p id="ldText">Initializing model…</p></div>
+  <canvas id="network" aria-hidden="true"></canvas>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="#home" class="logo">&lt;<span>SV</span>/&gt;</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <a href="#" class="btn btn-sm btn-primary" id="navResume" download>Resume</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+      <div class="hero-inner">
+        <p class="eyebrow reveal"><span class="dot"></span> Open to Data Science roles</p>
+        <h1 class="hero-title reveal">Hi, I'm <span class="grad" id="heroName">Simon V</span></h1>
+        <p class="hero-roles reveal" id="heroRoles"></p>
+        <h2 class="hero-sub reveal"><span id="typed"></span><span class="caret"></span></h2>
+        <p class="hero-tag reveal" id="heroTag"></p>
+        <p class="hero-text reveal" id="heroText"></p>
+        <div class="hero-cta reveal">
+          <a href="#projects" class="btn btn-primary">View Projects <i>→</i></a>
+          <a href="#" class="btn btn-ghost" id="heroResume" download>Download Resume</a>
+        </div>
+        <div class="socials reveal" id="heroSocials"></div>
+      </div>
+      <div class="stage reveal" id="stage">
+        <div class="scene" id="scene">
+          <div class="disc d1"></div><div class="disc d2"></div>
+          <div class="card3d" id="card3d">
+            <img src="assets/profile.jpeg" alt="Simon Vinsentpowl on a glowing holographic platform" width="700" height="700" fetchpriority="high" />
+            <div class="glare"></div><div class="scan"></div>
+          </div>
+          <div class="ring3d" aria-hidden="true">
+            <div class="chip3d" style="--a:0deg"><span>Python</span></div>
+            <div class="chip3d" style="--a:60deg"><span>SQL</span></div>
+            <div class="chip3d" style="--a:120deg"><span>PyTorch</span></div>
+            <div class="chip3d" style="--a:180deg"><span>LSTM</span></div>
+            <div class="chip3d" style="--a:240deg"><span>GenAI</span></div>
+            <div class="chip3d" style="--a:300deg"><span>AWS</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- METRICS -->
+    <section class="metrics">
+      <div class="container metrics-grid" id="metrics"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="section-tag reveal">01 / about</p>
+        <h2 class="section-title reveal">Who am I<span class="grad">?</span></h2>
+        <div class="about-grid">
+          <div class="terminal reveal">
+            <div class="terminal-bar">
+              <i></i><i></i><i></i>
+              <span>simon@portfolio: ~</span>
+            </div>
+            <pre class="terminal-body" id="terminal"></pre>
+          </div>
+          <div class="about-side reveal">
+            <div class="glass stat-card">
+              <h3>Currently</h3>
+              <ul class="plain">
+                <li><b>Data Science Intern</b> · Unified Mentor</li>
+                <li><b>BCA Data Science</b> · SRM IST (Rank Holder)</li>
+                <li><b>Learning</b> · Generative AI &amp; LLMs</li>
+              </ul>
+            </div>
+            <div class="glass stat-card">
+              <h3>Based in</h3>
+              <p id="aboutLocation"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="container">
+        <p class="section-tag reveal">02 / skills</p>
+        <h2 class="section-title reveal">Tech <span class="grad">Stack</span></h2>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <p class="section-tag reveal">03 / projects</p>
+        <h2 class="section-title reveal">Featured <span class="grad">Projects</span></h2>
+        <div class="filters reveal" id="filters" role="tablist"></div>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="container">
+        <p class="section-tag reveal">04 / experience</p>
+        <h2 class="section-title reveal">Internship <span class="grad">Journey</span></h2>
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
+
+    <!-- EDUCATION + CERTS -->
+    <section class="section" id="education">
+      <div class="container">
+        <p class="section-tag reveal">05 / education</p>
+        <h2 class="section-title reveal">Education &amp; <span class="grad">Certifications</span></h2>
+        <div class="edu-grid">
+          <div id="education-list"></div>
+          <div id="cert-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <p class="section-tag reveal">06 / contact</p>
+        <h2 class="section-title reveal">Let's <span class="grad">Connect</span></h2>
+        <div class="contact-card glass reveal">
+          <p class="contact-lead">
+            I'm looking for Data Scientist opportunities. If you have a role, a project, or just want to talk data — my inbox is open.
+          </p>
+          <div class="contact-actions" id="contactActions"></div>
+          <div class="contact-meta" id="contactMeta"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Designed &amp; built by <span class="grad">Simon V</span> · <span id="year"></span></p>
+    <a href="#home" class="to-top">↑ Back to top</a>
+  </footer>
+
+  <script src="js/projects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
